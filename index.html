@@ -1192,7 +1192,7 @@
         </div>
     </div>
 </div>
-<div class="card detour-card">
+<div class="card detour-card" id="detourCard">
     <div class="help-box fuel-theme">
         <h4>Is it worth detouring to a cheaper petrol station?</h4>
         <p>Motorway service stations often cost 10–20p per litre more than supermarket forecourts near junctions. Compare the two prices, enter how much you will buy and the extra miles of the detour — the tool shows the net saving.</p>
@@ -1280,7 +1280,7 @@
     </div>
 </div>
 
-<div class="card phev-card">
+<div class="card phev-card" id="phevCard">
     <div class="help-box">
         <h4>Plug-in hybrid (PHEV): electric leg + petrol leg</h4>
         <p>A PHEV drives on battery power for the first miles (electric leg) and switches to the petrol engine once the battery is low (petrol leg). Enter the miles you cover on a charge and the total trip — the tool adds both legs at their own prices.</p>
@@ -1441,6 +1441,8 @@ function showFuel() {
     document.getElementById('evWrapper').classList.add('hidden');
     document.getElementById('fuelRes').classList.remove('visible');
     document.getElementById('evRes').classList.remove('visible');
+    document.getElementById('detourCard').classList.remove('hidden');
+    document.getElementById('phevCard').classList.remove('hidden');
 }
 
 function showEv() {
@@ -1450,6 +1452,8 @@ function showEv() {
     document.getElementById('fuelWrapper').classList.add('hidden');
     document.getElementById('evRes').classList.remove('visible');
     document.getElementById('fuelRes').classList.remove('visible');
+    document.getElementById('detourCard').classList.add('hidden');
+    document.getElementById('phevCard').classList.add('hidden');
 }
 
 /* ===== Load / route chips ===== */
